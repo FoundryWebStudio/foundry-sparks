@@ -1,0 +1,43 @@
+{
+  "name": "foundry-sparks",
+  "version": "0.1.0",
+  "description": "A tiny canvas spark burst for the web. No dependencies, reduced-motion aware.",
+  "type": "module",
+  "main": "./dist/sparks.js",
+  "module": "./dist/sparks.js",
+  "types": "./dist/sparks.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/sparks.d.ts",
+      "import": "./dist/sparks.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "sparks",
+    "canvas",
+    "animation",
+    "particles",
+    "reduced-motion"
+  ],
+  "author": "Foundry Web Studio",
+  "license": "MIT",
+  "homepage": "https://foundryweb.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FoundryWebStudio/foundry-sparks.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FoundryWebStudio/foundry-sparks/issues"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
